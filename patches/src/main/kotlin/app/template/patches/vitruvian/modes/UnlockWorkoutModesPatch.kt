@@ -9,8 +9,7 @@ val unlockWorkoutModesPatch = patch(
     name = "Unlock workout modes",
     description = "Makes every workout mode available (Old School, Pump, Echo, Eccentric, etc.) " +
         "in Just Lift, routines and single exercises. Echo still requires a Trainer+ or newer.",
-    // Optional: the user turns this on in Morphe Manager.
-    default = false
+    default = true
 ) {
     compatibleWith(COMPATIBILITY_VITRUVIAN)
 

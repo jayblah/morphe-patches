@@ -8,8 +8,7 @@ import app.template.patches.shared.Constants.COMPATIBILITY_VITRUVIAN
 val enableJustLiftPatch = patch(
     name = "Enable Just Lift",
     description = "Unlocks Just Lift mode, its progression toggles and mirror mode.",
-    // Optional: the user turns this on in Morphe Manager.
-    default = false
+    default = true
 ) {
     compatibleWith(COMPATIBILITY_VITRUVIAN)
 
