@@ -1,12 +1,12 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0** (`main`) · **1 patch** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.1** (`main`) · **1 patch** across **1 app** · back to [README](README.md)
 
 ---
 
 ## Vitruvian (com.vitruvian)
 
-**Supported versions:** `2.3.4`
+**Supported versions:** `v2.3.4`
 
 | Patch | Details |
 |---|---|

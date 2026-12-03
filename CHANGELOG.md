@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/jayblah/morphe-patches/compare/v1.0.0...v1.0.1) (2026-12-03)
+
+### 🐛 Bug Fixes
+
+* match Vitruvian version name and patcher 2.8.0 ([b60ace0](https://github.com/jayblah/morphe-patches/commit/b60ace0ccfd22c51fa187a812a0d6de95e7ff721))
+
 ## 1.0.0 (2026-12-03)
 
 ### ✨ New Features
