@@ -19,11 +19,11 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.1](https://github.com/jayblah/morphe-patches/releases/tag/v1.0.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.1.0](https://github.com/jayblah/morphe-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Vitruvian**](PATCHES.md#vitruvian-comvitruvian) | 1 | `v2.3.4` | [`com.vitruvian`](https://play.google.com/store/apps/details?id=com.vitruvian) |
+| 1 | [**Vitruvian**](PATCHES.md#vitruvian-comvitruvian) | 3 | `v2.3.4` | [`com.vitruvian`](https://play.google.com/store/apps/details?id=com.vitruvian) |
 <!-- PATCHES_END -->
 
 ### 🛠️ Building locally
